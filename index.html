@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,6 +9,7 @@
     />
     <link rel="stylesheet" href="./css/styles.css" />
     <title>Home - Holozon</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   </head>
   <body>
     <header>
@@ -21,6 +22,11 @@
         <ul>
           <li><a href="./index.html">Home</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -36,49 +42,12 @@
 
       <section>
         <h2 class="title-productos text-secondary">Nuestros productos</h2>
-
-        <div class="contendedor-tarjetas">
-          <article class="card text-dark">
-            <img src="./img/kanata.webp" alt="imagen de kanata plushie" />
-            <h3>Kanata plushie</h3>
-            <p>Main outfit</p>
-            <p>$5000</p>
-            <button class="btn bg-secondary text-secondary">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card text-dark">
-            <img
-              src="./img/amane_kanata_work_outfit.png"
-              alt="imagen de kanata plushie"
-            />
-            <h3>Kanata plushie</h3>
-            <p>Work outfit</p>
-            <p>$5000</p>
-            <button class="btn bg-secondary text-secondary">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card text-dark">
-            <img
-              src="./img/magical_girl_kanata.webp"
-              alt="imagen de kanata plushie"
-            />
-            <h3>Kanata plushie</h3>
-            <p>Magical Girl outfit</p>
-            <p>$5000</p>
-            <button class="btn bg-secondary text-secondary">
-              Agregar al carrito
-            </button>
-          </article>
-        </div>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
       </section>
     </main>
 
     <footer>
-      <p>Holozon hecho por Kevin</p>
+      <p>Holozon by Kevin Fuentes</p>
       <nav>
         <ul class="footer-list">
           <li>
@@ -88,5 +57,6 @@
         </ul>
       </nav>
     </footer>
+    <script src="./js/index.js" type="module"></script>
   </body>
 </html>

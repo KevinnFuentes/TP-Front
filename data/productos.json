@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "nombre": "Kanata plushie - Main Outfit",
+    "precio": 37800,
+    "img": "img/kanata.webp"
+  },
+  {
+    "id": "2",
+    "nombre": "Kanata plushie - Work Outfit",
+    "precio": 37800,
+    "img": "img/amane_kanata_work_outfit.png"
+  },
+  {
+    "id": "3",
+    "nombre": "Kanata plushie - Magical Girl Outfit",
+    "precio": 37800,
+    "img": "img/magical_girl_kanata.webp"
+  },
+  {
+    "id": "4",
+    "nombre": "Kanata acrylic - Work Outfit",
+    "precio": 17800,
+    "img": "img/acrylicWorkOutfit.webp"
+  },
+  {
+    "id": "5",
+    "nombre": "Kanata acrylic - New Year Outfit",
+    "precio": 17800,
+    "img": "img/acrylicNewYearOutfit.webp"
+  },
+  {
+    "id": "6",
+    "nombre": "Kanata acrylic - Cutesy Punk Outfit",
+    "precio": 17800,
+    "img": "img/acrylicCutesyPunkOutfit.webp"
+  }
+]

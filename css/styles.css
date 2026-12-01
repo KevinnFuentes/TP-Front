@@ -52,6 +52,7 @@ h2 {
   font-weight: bold;
   padding: 1.6rem;
   border-radius: 1rem;
+  cursor: pointer;
 }
 
 header,
@@ -102,7 +103,9 @@ footer .footer-list {
   padding: 0.5rem;
 }
 
-/*COLORES*/
+/* -------------------------------------------------------------------------- */
+/*                                   COLORES                                  */
+/* -------------------------------------------------------------------------- */
 
 .bg-primary {
   background-color: #1e1e2e;
@@ -124,7 +127,24 @@ footer .footer-list {
   color: #89dceb;
 }
 
-/*HOME*/
+.btn-eliminar-carrito {
+  background-color: #e64553;
+  border: 2px solid #1e1e2e;
+}
+
+.btn-vaciar-carrito {
+  background-color: #04a5e5;
+  color: #1e1e2e;
+}
+
+.btn-vaciar-carrito:hover {
+  background-color: #d20f39;
+  color: #eff1f5;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                    HOME                                    */
+/* -------------------------------------------------------------------------- */
 
 .inicio {
   display: flex;
@@ -145,7 +165,7 @@ footer .footer-list {
   padding: 3rem;
 }
 
-.contendedor-tarjetas {
+.contenedor-tarjetas {
   display: flex;
   justify-content: center;
   gap: 2rem;
@@ -171,7 +191,9 @@ footer .footer-list {
   object-fit: cover;
 }
 
-/*CONTACTO*/
+/* -------------------------------------------------------------------------- */
+/*                                  CONTACTO                                  */
+/* -------------------------------------------------------------------------- */
 
 .contacto {
   width: 100%;
@@ -226,4 +248,63 @@ footer .footer-list {
 .form-contacto .btn {
   display: block;
   margin-left: auto;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                MEDIA QUERIES                               */
+/* -------------------------------------------------------------------------- */
+
+@media (max-width: 600px) {
+  header,
+  footer {
+    flex-direction: column;
+  }
+
+  .header-nav,
+  .div-logo {
+    margin: 0;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                Nuevo Carrito                               */
+/* -------------------------------------------------------------------------- */
+
+.mensaje-carrito-vacio {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+.acciones-carrito {
+  margin-top: 2rem;
+}
+
+.carr-vacio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.portrait {
+  width: 102px;
+  height: 236px;
+}
+
+.swal2-styled {
+  font-size: 18px;
+  padding: 10px 20px;
+}
+
+.res-carrito {
+  font-size: 2.4rem;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+#resumen-carrito {
+  align-self: flex-start;
+  width: 100%;
 }

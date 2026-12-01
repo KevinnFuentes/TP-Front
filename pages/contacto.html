@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,13 +21,17 @@
         <ul>
           <li><a href="../index.html">Home</a></li>
           <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
         </ul>
       </nav>
     </header>
     <main>
       <section class="contacto">
         <h1 class="title-contacto text-secondary">Contacta con nosotros</h1>
-        <!-- modify this form HTML and place wherever you want your form -->
         <form
           class="form-contacto"
           action="https://formspree.io/f/xppqjeaj"
@@ -46,7 +50,6 @@
               <textarea name="message"></textarea>
             </label>
           </div>
-          <!-- your other form fields go here -->
           <button class="btn bg-secondary text-secondary" type="submit">
             Enviar
           </button>
@@ -54,7 +57,7 @@
       </section>
     </main>
     <footer>
-      <p>Holozon hecho por Kevin</p>
+      <p>Holozon by Kevin Fuentes</p>
       <nav>
         <ul class="footer-list">
           <li>
@@ -64,5 +67,6 @@
         </ul>
       </nav>
     </footer>
+    <script type="module" src="../js/contacto.js"></script>
   </body>
 </html>
